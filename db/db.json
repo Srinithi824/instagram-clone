@@ -1,0 +1,116 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "srinithi",
+      "profilePic": "image/assets/dp.jpg",
+      "postImage": "image/assets/meera.avif",
+      "caption": "Morning vibes ☀️",
+      "likes": 120,
+      "comments": [
+        {
+          "id": 1,
+          "user": "karthi",
+          "text": "Nice pic 🔥"
+        },
+        {
+          "id": 2,
+          "user": "anu",
+          "text": "Super 💯"
+        }
+      ],
+      "time": "2 hours ago"
+    },
+    {
+      "id": "2",
+      "username": "arun",
+      "profilePic": "image/assets/dp3.jpg",
+      "postImage": "image/assets/post 2.jpg",
+      "caption": "Chill day 😎",
+      "likes": 89,
+      "comments": [
+        {
+          "id": 1,
+          "user": "sri",
+          "text": "Cool 😍"
+        }
+      ],
+      "time": "5 hours ago"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "Srinithi L",
+    "profilePic": "image/assets/dp.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "arun",
+      "profilePic": "image/assets/dp3.jpg",
+      "postImage": "image/assets/post 2.jpg"
+    },
+    {
+      "id": "2",
+      "username": "Abi",
+      "profilePic": "image/assets/dp2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "amsu",
+      "profilePic": "image/assets/dp3.jpg",
+      "postImage": "image/assets/post 2.jpg"
+    },
+    {
+      "id": "4",
+      "username": "meera",
+      "profilePic": "image/assets/dp.jpg",
+      "postImage": "image/assets/post 2.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "username": "srinithi",
+      "profilePic": "/image/assets/dp.jpg",
+      "Image": "/image/assets/s1.jpg"
+    },
+    {
+      "id": "2",
+      "username": "Amsavarathan",
+      "profilePic": "/image/assets/dp3.jpg",
+      "Image": "/image/assets/s2.jpeg"
+    },
+    {
+      "id": "3",
+      "username": "Sai Meera",
+      "profilePic": "/image/assets/dp2.jpg",
+      "Image": "/image/assets/s3.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "4",
+      "username": "meera",
+      "profilePic": "image/assets/dp.jpg"
+    },
+    {
+      "id": "3",
+      "username": "amsu",
+      "profilePic": "image/assets/dp3.jpg"
+    },
+    {
+      "id": "2",
+      "username": "Abi",
+      "profilePic": "image/assets/dp2.jpg"
+    },
+    {
+      "id": "1",
+      "username": "arun"
+    },
+    {
+      "id": "3",
+      "username": "amsu"
+    }
+  ]
+}
